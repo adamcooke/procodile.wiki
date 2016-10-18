@@ -1,1 +1,37 @@
-Configuration docs
+You should already be familiar with the `Procfile` by this point. This file just contains the names of processes and the commands to run but there are lots of other configuration options which are available to you.
+
+## `Procfile.options`
+
+In order to add configuration for Procodile, you'll need to create a `Procfile.options` file in the root of your application. This works alongside your `Procfile` so you need to keep that too.
+
+Every option in this file is optional. If you don't configure something, the default will be used. Below is a full example `Procfile.options` file with examples and the current defaults.
+
+```yaml
+# The name of the application as shown on the console (default is 'Procodile')
+app_name: Llama Kit
+# The directory that all PIDs will be stored in (default is 'pids')
+pid_root: tmp/procodile-pids
+# The direcory that the procodile log file will be stored (default is 'procodile.log')
+log_path: log/procodile.log
+
+# The next part allows you to add configuration for each type of process
+processes:
+  web:
+    # The number of this type of process that should be started (default is 1)
+    quantity: 2
+    # The path to store STDOUT/STDERR output for this process (default is to store in the procodile log)
+    log_path: log/processs/web.log
+    # The mode that should be used when restart this process (default is term-start)
+    restart_mode: usr2
+    # The maximum number of respawns that are permitted in the respawn window (default is 5)
+    max_repawns: 10
+    # The size of the respawn window (in seconds) (default is 3600)
+    respawn_window: 300
+    # The signal to send to terminate this process (default is TERM)
+    term_signal: INT
+
+# You can add environment variables which should be provided to any spawned processes
+env:
+  RAILS_ENV: production
+  SECRET_KEY_BASE: XXX
+```
