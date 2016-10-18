@@ -5,4 +5,11 @@ Welcome to the Procodile Wiki. On here you'll find all the resources you need to
 * [[CLI Reference|cli-reference]]
 * [[Deployments|deployments]]
 
+### Other documents
+
+* [[Restart modes|restart-modes]]
+* [[Managing PID files|pid-files]]
+* [[The application root path|root-path]]
+* [[Procodile & Puma|procodile-puma]]
+
 ![Screenshot](https://share.adam.ac/16/cAZRKUM7.png)
