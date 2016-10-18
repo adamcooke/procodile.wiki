@@ -1,8 +1,8 @@
 You should already be familiar with the `Procfile` by this point. This file just contains the names of processes and the commands to run but there are lots of other configuration options which are available to you.
 
-## `Procfile.options`
+## Procfile.options
 
-In order to add configuration for Procodile, you'll need to create a `Procfile.options` file in the root of your application. This works alongside your `Procfile` so you need to keep that too.
+In order to add configuration for Procodile, you'll need to create a `Procfile.options` file in the root of your application. This works alongside your `Procfile` so you need to keep that too. It is recommended that you check your `Procfile.options` file into your repository.
 
 Every option in this file is optional. If you don't configure something, the default will be used. Below is a full example `Procfile.options` file with examples and the current defaults.
 
@@ -34,4 +34,16 @@ processes:
 env:
   RAILS_ENV: production
   SECRET_KEY_BASE: XXX
+```
+
+## Procfile.local
+
+In addition to the options file, Procodile will also look in a `Procfile.local` file. It is recommended that this file is not checked into your repository and it used to override configuration on a per deployment/installation basis. For example, you may wish to increase/decrease the quantity of processes in certain situations.
+
+As above, you don't need to add every option, just ones you wish to override.
+
+```yaml
+processes:
+  worker:
+    quantity: 4
 ```
