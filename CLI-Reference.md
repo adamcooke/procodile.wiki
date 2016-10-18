@@ -1,5 +1,7 @@
 The `procfile` command line tool is your primary way of interacting with Procodile. It handles starting, stopping, restarting as well as providing information about the status of your application. This page outlines each of the commands that are available along with the additional options that they support.
 
+Before get involves in the processes, there's one option that can be passed to all of these methods - `--root` or `-r` for short. This specifies the root of your application. If you don't pass one, we will use your current working directory as the root path. 
+
 ## `start`
 
 The `start `command will start all your application's processes. If the Procodile supervisor process is not running, it will first start that for you. The supervisor process is designed to remaining running at all times so you shouldn't need to worry about this.
@@ -26,5 +28,37 @@ This will stop your application's processes. By default, the Procodile superviso
 
 This will restart your application's processes. This is usually run the most frequently and will likely be used each time you deploy code or make changes to your application code.
 
+When restarting, Procodile will also ensure that the application is running the correct number of processes based on the `quantity` options specified in your configuration. If there are too many running when you restart, it'll stop them. If there aren't enough, it'll start some more.
+
 * `-p` or `--processes` - by default all process types will be restarted, if you'd prefer to only restart certain processes you can pass a list here. You can restart individual types or instances. For example `web.2,worker` to restart the web.2 process and all worker processes.
 * `-t` or `--tag` - the tag to assign to any new processes started by this action. See the [[process tagging|Process-Tagging]] page for more information about this.
+
+## `status`
+
+This command will display the full status of all processes plus the supervisor process. It includes:
+
+* A full process list including the status of processes, the time they started, their PIDs, the number of times they have been re-spawned and their tag.
+* A list of active environment variables
+* Details about the supervisor process and your application root directory.
+
+You can pass `--json` to this method to receive all status information as a JSON hash.
+
+## `check_concurrency`
+
+If you make changes to the quantity of processes in your config files and wish to start/stop processes to match without running a full restart, you can use this method. It will compare the running processes against the quantities desired in the configuration files and start/stop as appropriate.
+
+* `--no-reload` - by default, running `check_concurrency` will reload the configuration before checking. You can pass this option to simply check concurrency against that data in memory from the last time the config was loaded.
+
+## `reload`
+
+If you make changes to your `Procfile` or `Procfile.options` files you can push these updates into the running supervisor using the `reload` command.
+
+* If you increase or decrease the quantity of processes required, they will be changed the next you start/restart a process or when you run `check_concurrency`.
+* If you change a command, the old command will continue to run until you next `restart`.
+* Changes to environment variables will apply next time a process is started.
+* Changes to the restart mode of a process will apply straight away so this will be used on the next restart.
+* Changes to `app_name`, `log_path` and `pid_root` will not be updated until the supervisor is restarted.
+
+## `kill`
+
+It is rare you'll need this command. This will look in your `pids` directory and send `KILL` signals to every process mentioned. This is why it's important that the directory is only used for Procodile managed processes. 
