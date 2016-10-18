@@ -1,4 +1,4 @@
-* [[Welcome|welcome]]
+* [[Welcome|home]]
 * [[Getting Started|getting-started]]
 * [[Configuration|configuration]]
 * [[CLI Reference|cli-reference]]
