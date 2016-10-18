@@ -9,7 +9,7 @@ Welcome to the Procodile Wiki. On here you'll find all the resources you need to
 
 * [[Restart modes|restart-modes]]
 * [[Managing PID files|pid-files]]
-* [[The application root path|root-path]]
+* [[The application root path|The-Application-Root-Path]]
 * [[Procodile & Puma|procodile-puma]]
 
 ![Screenshot](https://share.adam.ac/16/cAZRKUM7.png)
