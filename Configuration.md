@@ -14,7 +14,12 @@ pid_root: tmp/procodile-pids
 # The direcory that the procodile log file will be stored (default is 'procodile.log')
 log_path: log/procodile.log
 
-# The next part allows you to add configuration for each type of process
+# You can add environment variables which should be provided to any spawned processes
+env:
+  RAILS_ENV: production
+  SECRET_KEY_BASE: XXX
+
+# Per-process configuration options
 processes:
   web:
     # The number of this type of process that should be started (default is 1)
@@ -29,11 +34,9 @@ processes:
     respawn_window: 300
     # The signal to send to terminate this process (default is TERM)
     term_signal: INT
-
-# You can add environment variables which should be provided to any spawned processes
-env:
-  RAILS_ENV: production
-  SECRET_KEY_BASE: XXX
+    # Environment variables that will be given to all instances of this process when they start
+    env: 
+      PORT: 5500
 ```
 
 ## Procfile.local
