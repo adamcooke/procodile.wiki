@@ -34,6 +34,10 @@ processes:
     respawn_window: 300
     # The signal to send to terminate this process (default is TERM)
     term_signal: INT
+    # Set the port (and address) that Procodile should listen on to proxy TCP traffic to your instances
+    # when proxy mode is enabled (there is no default port and the default address is 127.0.0.1)
+    proxy_port: 5050
+    proxy_address: 0.0.0.0
     # Environment variables that will be given to all instances of this process when they start
     env: 
       PORT: 5500
