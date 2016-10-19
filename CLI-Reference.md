@@ -15,7 +15,8 @@ The following options are only available if the supervisor is not already runnin
 * `--clean` - this will remove the contents of your `pids` directory before starting. This avoids the supervisor picking up any old processes and managing them when it shouldn't.
 * `--no-respawn` - this will disable all respawning of processes managed by Procodile. If a process stops working, it will stay like that until started again.
 * `--stop-when-none` - when enabled, the supervisor process will be stopped when there are no processes monitored.
-* `-d` or `--dev` - this is the same as specifying `--foreground`, `--brittle` and `--stop-when-none`. It's ideal when you want to run your application in the foreground when developing it because processes with issues won't just be started blindly.
+* `-x` or `--proxy` - this will enable [[proxy mode|ports-&-proxy]]
+* `-d` or `--dev` - this is the same as specifying `--foreground`, `--brittle`, `--proxy` and `--stop-when-none`. It's ideal when you want to run your application in the foreground when developing it because processes with issues won't just be started blindly.
 
 ## `stop`
 
