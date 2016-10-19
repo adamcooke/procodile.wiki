@@ -26,8 +26,8 @@ processes:
   web:
     # The number of this type of process that should be started (default is 1)
     quantity: 2
-    # The path to store STDOUT/STDERR output for this process (default is to store
-    # in the procodile log)
+    # The path to store STDOUT/STDERR output for this process (default is to
+    # store in the procodile log)
     log_path: log/processs/web.log
     # The mode that should be used when restart this process (default
     # is term-start)
