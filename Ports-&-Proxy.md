@@ -16,3 +16,5 @@ To enable the proxy you need to start the supervisor with the `--proxy` (or `-x`
 $ procodile stop --stop-supervisor
 $ procodile start --proxy
 ```
+
+You'll be able to use the `procodile status` command to see further information.
