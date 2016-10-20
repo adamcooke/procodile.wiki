@@ -12,5 +12,3 @@ Welcome to the Procodile Wiki. On here you'll find all the resources you need to
 * [[Managing PID files|pid-files]]
 * [[The application root path|The-Application-Root-Path]]
 * [[Ports & Proxy|Ports-&-Proxy]]
-
-![Screenshot](https://share.adam.ac/16/cAZRKUM7.png)
