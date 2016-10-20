@@ -4,6 +4,7 @@ Welcome to the Procodile Wiki. On here you'll find all the resources you need to
 * [[Configuration|configuration]]
 * [[CLI Reference|cli-reference]]
 * [[Deployments|deployments]]
+* [[Questions|questions]]
 
 ### Other documents
 
