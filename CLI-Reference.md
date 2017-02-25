@@ -44,6 +44,8 @@ This command will display the full status of all processes plus the supervisor p
 
 You can pass `--json` to this method to receive all status information as a JSON hash.
 
+You can pass `--simple` to this method to receive a simple output about the current state of everything. This is a single word (`OK`, `Issues` or `NotRunning`) followed by a description of the state.
+
 ## `check_concurrency`
 
 If you make changes to the quantity of processes in your config files and wish to start/stop processes to match without running a full restart, you can use this method. It will compare the running processes against the quantities desired in the configuration files and start/stop as appropriate.
