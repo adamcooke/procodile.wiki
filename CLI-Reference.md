@@ -24,6 +24,7 @@ This will stop your application's processes. By default, the Procodile superviso
 
 * `-p` or `--processes` - by default all process types will be stopped, if you'd prefer to only stop certain processes you can pass a list here. You can stop individual types or instances. For example `web.2,worker` to stop the web.2 process and all worker processes.
 * `-s` or `--stop-supervisor` - when stopping, the supervisor will remain running but if you'd like to stop it when all processes are stopped you can pass this option.
+* `--wait` - rather than returning immediately, the program will wait until all processes and the supervisor have stopped before exiting.
 
 ## `restart`
 
