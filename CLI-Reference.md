@@ -66,3 +66,17 @@ If you make changes to your `Procfile` or `Procfile.options` files you can push 
 ## `kill`
 
 It is rare you'll need this command. This will look in your `pids` directory and send `KILL` signals to every process mentioned. This is why it's important that the directory is only used for Procodile managed processes. 
+
+
+## `run`
+
+This allows you to execute a command with the environment variables you have configured in your `Procfile.options` already set. You might use this for invoking a test suite or another one-off command.
+
+```
+procodile run -- bundle exec rake test
+procodile run -E test -- bundle exec rake test
+```
+
+## `console`
+
+This runs your configured `console_command` with your environment set. It's basically the same as `run` but you don't need to enter the full console command because it's been pre-configured.
