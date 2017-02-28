@@ -19,6 +19,11 @@ log_path: log/procodile.log
 # rather than being placed into the single procodile.log file
 log_root: log
 
+# If your application has a console, you can add it here so you can load it 
+# your environment variables (below) already set. To open the console just 
+# run `procodile console`.
+console_command: bundle exec rails console
+
 # You can add environment variables which should be provided to any
 # spawned processes
 env:
