@@ -79,4 +79,4 @@ procodile run -E test -- bundle exec rake test
 
 ## `console`
 
-This runs your configured `console_command` with your environment set. It's basically the same as `run` but you don't need to enter the full console command because it's been pre-configured.
+This runs your configured `console_command` with your environment set. It's basically the same as `run` but you don't need to enter the full console command because it's been pre-configured. Refer to [configuration](https://github.com/adamcooke/procodile/wiki/Configuration) on how to set the command.
