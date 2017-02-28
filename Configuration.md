@@ -9,11 +9,14 @@ Every option in this file is optional. If you don't configure something, the def
 ```yaml
 # The name of the application as shown on the console (default is 'Procodile')
 app_name: Llama Kit
+
 # The directory that all PIDs will be stored in (default is 'pids')
 pid_root: tmp/procodile-pids
+
 # The path to the log file where the procodile log will be stored. By default
 # this will be `procodile.log` in the root of your application.
 log_path: log/procodile.log
+
 # The directory where log files should be stored. This is optional. If specified,
 # each process's log output will be stored in a separate file in this directory
 # rather than being placed into the single procodile.log file
