@@ -11,9 +11,13 @@ Every option in this file is optional. If you don't configure something, the def
 app_name: Llama Kit
 # The directory that all PIDs will be stored in (default is 'pids')
 pid_root: tmp/procodile-pids
-# The directory that the procodile log file will be stored (default
-# is 'procodile.log')
+# The path to the log file where the procodile log will be stored. By default this
+# will be `procodile.log` in the root of your application.
 log_path: log/procodile.log
+# The directory where log files should be stored. This is optional. If specified,
+# each process's log output will be stored in a separate file in this directory
+# rather than being placed into the single procodile.log file
+log_root: log
 
 # You can add environment variables which should be provided to any
 # spawned processes
@@ -27,8 +31,11 @@ processes:
     # The number of this type of process that should be started (default is 1)
     quantity: 2
     # The path to store STDOUT/STDERR output for this process (default is to
-    # store in the procodile log)
+    # store in the procodile log or in the log_root if specified)
     log_path: log/processs/web.log
+    # Set the name of the log file to use if log_path isn't provided and a 
+    # log_root has been set.
+    log_file_name: webserver.log
     # The mode that should be used when restart this process (default
     # is term-start)
     restart_mode: usr2
