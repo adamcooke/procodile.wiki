@@ -94,3 +94,16 @@ user_reexec: true
 * `root` - specifies the root of your application
 * `user` - specifies the user that will be running your application
 * `user_reexec` - specifies whether the `procodile` command should be re-executed as the correct user (using sudo) if it is run by the wrong user. If not enabled, the command will just tell you to run the command as the correct user.
+
+### Defining multiple apps
+
+If you have multiple applications on your server, you can define them all in this file. You'll be prompted to choose one when you run `procodile`.
+
+```yaml
+-
+  name: Widgets App
+  root: /path/to/widgets/app
+-
+  name: Another App
+  root: /path/to/another/app
+```
