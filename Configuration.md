@@ -79,9 +79,7 @@ processes:
 
 ## Server-wide configuration
 
-If you're just running a single application on a server, the server-wide configuration file may prove to be useful. This is good if you're running multiple application servers for the same application and want to be able to easily execute procodile commands on the server. 
-
-Server-wide config allows you to specify the default user & path for your application. This means that wherever and whoever you run the `procodile` command as it will always be executed by the right user and in the right directory.
+The server-wide configuration allows you to define one (or more) applications which can be invoked without first entering the application's directory. This allows you to run `procodile` commands from any directory as any user and Procdile will ensure the application is executed as the correct user in the right directory.
 
 This file should be placed in `/etc/procodile`.
 
