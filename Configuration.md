@@ -54,10 +54,10 @@ processes:
     respawn_window: 300
     # The signal to send to terminate this process (default is TERM)
     term_signal: INT
-    # The network protocol used by this process (default is tcp). This is
-    # used when auto-allocating ports for a process to run on. Can set as
-    # tcp or udp. If the process doesn't listen on any interfaces, you can
-    # set it to false.
+    # The network protocol used by this process. This is used when allocating
+    # a port number for this process if Procodile has been configured to 
+    # handle port allocation for you. You can set it to tcp or udp. The proxy
+    # features below will not work unless this is set to tcp.
     network_protocol: tcp
     # Set the port (and address) that Procodile should listen on to proxy
     # TCP traffic to your instances when proxy mode is enabled (there is 
