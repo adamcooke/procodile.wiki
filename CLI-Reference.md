@@ -17,7 +17,7 @@ The following options are only available if the supervisor is not already runnin
 * `--stop-when-none` - when enabled, the supervisor process will be stopped when there are no processes monitored.
 * `-x` or `--proxy` - this will enable [[proxy mode|ports-&-proxy]]
 * `-d` or `--dev` - this is the same as specifying `--foreground`, `--brittle`, `--proxy` and `--stop-when-none`. It's ideal when you want to run your application in the foreground when developing it because processes with issues won't just be started blindly.
-* `--ports` - this allows you to set the port that is allocated to a process type. If you would like Procodile to assign ports to your processes, you can ask it to do this. Using `--ports` you can specify a port (only likely to be useful for processes with just a single instance) or ask for random ports. For example to start the web server on port 5000 and workers on random ports, use `--ports=web:5000,worker`
+* `--ports` - this allows you request that procodile allocates random ports to your processes. You should provide a list of process names that should have allocated ports. For example: `--ports=web,websocket`.
 
 ## `stop`
 
