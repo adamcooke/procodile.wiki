@@ -2,7 +2,7 @@ Procodile can handle allocation of ports to your process. When you use this, Pro
 
 To allocate ports to processes, just pass the process names to the `--ports` variable when running `procodile start`. For example: `--ports=web,websocket`.
 
-## Proxy
+## Proxy
 
 Procodile has a built-in development-only proxy which allows you to route traffic to the instances of your processes (much like you'll probably do in production). This proxy should only be used in development and is not designed to handle production traffic - you should use something like nginx or HAProxy.
 
