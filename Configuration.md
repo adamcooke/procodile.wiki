@@ -56,7 +56,7 @@ processes:
     term_signal: INT
     # The network protocol used by this process. This is used when allocating
     # a port number for this process if Procodile has been configured to 
-    # handle port allocation for you. You can set it to tcp or udp. The proxy
+    # handle port allocation for you. You can set it to tcp or udp (default tcp). The proxy
     # features below will not work unless this is set to tcp.
     network_protocol: tcp
     # Set the port (and address) that Procodile should listen on to proxy
