@@ -6,7 +6,7 @@ Welcome to the Procodile Wiki. On here you'll find all the resources you need to
 * [[Deployments|deployments]]
 * [[Questions|questions]]
 
-### Other documents
+### Other documents
 
 * [[Restart modes|restart-modes]]
 * [[Managing PID files|pid-files]]
