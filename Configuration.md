@@ -91,19 +91,13 @@ processes:
 
 ## Server-wide configuration
 
-The server-wide configuration allows you to define one (or more) applications which can be invoked without first entering the application's directory. This allows you to run `procodile` commands from any directory as any user and Procdile will ensure the application is executed as the correct user in the right directory.
+The server-wide configuration allows you to define one (or more) applications which can be invoked without first entering the application's directory. This allows you to run `procodile` commands from any directory and Procodile will make sure it is executed from the right place.
 
 This file should be placed in `/etc/procodile`.
 
 ```yaml
 root: /opt/appmail/app/current
-user: appmail
-user_reexec: true
 ```
-
-* `root` - specifies the root of your application
-* `user` - specifies the user that will be running your application
-* `user_reexec` - specifies whether the `procodile` command should be re-executed as the correct user (using sudo) if it is run by the wrong user. If not enabled, the command will just tell you to run the command as the correct user.
 
 ### Defining multiple apps
 
