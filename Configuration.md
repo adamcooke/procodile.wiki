@@ -10,7 +10,8 @@ Every option in this file is optional. If you don't configure something, the def
 # The name of the application as shown on the console (default is 'Procodile')
 app_name: Llama Kit
 
-# The absolute path to the application (optional but useful when working with symlinks)
+# The absolute path to the application (optional but useful when working
+# with symlinks)
 root: /absolute/path/to/app
 
 # The directory that all PIDs will be stored in (default is 'pids')
