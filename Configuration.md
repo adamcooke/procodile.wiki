@@ -25,6 +25,10 @@ log_path: log/procodile.log
 # rather than being placed into the single procodile.log file
 log_root: log
 
+# The user that the application should be run as. If specified, procodile will
+# ensure that commands are executed as this user using sudo.
+user: rails
+
 # If your application has a console, you can add it here so you can load it 
 # your environment variables (below) already set. To open the console just 
 # run `procodile console`.
