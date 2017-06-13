@@ -62,6 +62,9 @@ processes:
     respawn_window: 300
     # The signal to send to terminate this process (default is TERM)
     term_signal: INT
+    # If set, Procodile will automatically set PORT environment variables to 
+    # instances of this process starting from this number
+    allocate_port_from: 7000
     # The network protocol used by this process. This is used when allocating
     # a port number for this process if Procodile has been configured to 
     # handle port allocation for you. You can set it to tcp or udp (default tcp). The proxy
