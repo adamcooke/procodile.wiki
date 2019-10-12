@@ -57,7 +57,7 @@ processes:
     restart_mode: usr2
     # The maximum number of respawns that are permitted in the re-spawn
     # window (default is 5)
-    max_repawns: 10
+    max_respawns: 10
     # The size of the respawn window (in seconds) (default is 3600)
     respawn_window: 300
     # The signal to send to terminate this process (default is TERM)
